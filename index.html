@@ -1,0 +1,151 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookHub - Bem-vindo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="barra-topo">
+            <h1 class="logotipo">BookHub</h1>
+            <div class="container-busca">
+                <input type="text" placeholder="Pesquisar livros...">
+            </div>
+        </div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#sobre">SOBRE</a></li>
+                <li><a href="#contato">CONTATO</a></li>
+                <li><a href="#" id="abrir-login" class="menu-login">LOGIN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-conteudo">
+            <h2>Sua próxima grande história começa aqui.</h2>
+            <h3>Explore nosso acervo curado e encontre o livro perfeito para você. </h3><br>
+            <a href="#destaques" class="botao-destaque">VER DESTAQUES</a>
+        </div>
+    </section>
+
+
+    <main class="conteudo-principal">
+        <h2 id="destaques" class="titulo-principal">EXPLORE AS CATEGORIAS</h2>
+
+        <div class="grade-livros">
+
+            <div class="cartao-livro">
+                <span class="tag-categoria">ROMANCE</span>
+                <div class="capa-livro"><img
+                        src="https://m.media-amazon.com/images/I/51rYpN7U5iL._SY445_SX342_ML2_.jpg"></div>
+                <div class="detalhes-livro">
+                    <h3>Your Name</h3>
+                    <button onclick="location.href='romance.html'" class="botao-acao">ABRIR CATEGORIA</button>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <span class="tag-categoria">TECNOLOGIA</span>
+                <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/51QepTFdK7L._SY522_.jpg"></div>
+                <div class="detalhes-livro">
+                    <h3>Técnicas de Invasão</h3>
+                    <button onclick="location.href='tecnologia.html'" class="botao-acao">ABRIR CATEGORIA</button>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <span class="tag-categoria">FICÇÃO</span>
+                <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/814fe-s2DSL._SY466_.jpg"></div>
+                <div class="detalhes-livro">
+                    <h3>Uma dobra no tempo</h3>
+                    <button onclick="location.href='ficcao.html'" class="botao-acao">ABRIR CATEGORIA</button>
+                </div>
+            </div>
+        </div>
+
+        <section id="sobre" class="secao-info">
+            <h2>POR QUE O BOOKHUB?</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <h3>Seleção a dedo</h3>
+                    <p>Selecionamos apenas os títulos mais comprados.</p>
+                </div>
+                <div class="info-item">
+                    <h3>Simplicidade</h3>
+                    <p>Uma interface limpa para que o foco seja apenas um: a localização das obras.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="rodape-conteudo">
+            <div class="contato-info">
+                <h2 style="color: #8b0000; margin-bottom: 15px;">CONTATO</h2>
+                <p>Email: guilherme.or@estuante.iftm.edu.br</p>
+                <p>Tel: (34) 9665-8769</p>
+                <p style="margin-top: 10px;">Nossa Sede: IFTM Campus Uberaba, MG</p>
+            </div>
+            <div class="contato-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3756.2415516089855!2d-47.94056262391038!3d-19.69171703080644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94badd0768b556f3%3A0x6e9f1a0e8838b550!2sIFTM%20-%20Campus%20Uberaba!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.8rem; color: #444;">© 2026 BookHub - Todos os direitos reservados.</p>
+    </footer>
+
+    <div id="modal-login" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <h2 class="titulo-login">Entrar no BookHub</h2>
+            <form class="formulario-login">
+                <div class="grupo-campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="grupo-campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Sua senha" required>
+                </div>
+                <button type="submit" class="botao-acao btn-entrar">ENTRAR</button>
+                <div class="links-uteis">
+                    <a href="#">Esqueceu a senha?</a>
+                    <a href="#">Criar uma conta</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('modal-login');
+        const btnAbrir = document.getElementById('abrir-login');
+        const btnFechar = document.querySelector('.fechar-modal');
+
+        btnAbrir.addEventListener('click', function (e) {
+            e.preventDefault();
+            modal.style.display = 'flex';
+        });
+
+        btnFechar.addEventListener('click', function () {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', function (e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+
+</html>

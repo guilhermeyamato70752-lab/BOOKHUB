@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookHub - Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="barra-topo">
+            <a href="index.html">
+                <h1 class="logotipo">BookHub</h1>
+            </a>
+        </div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#sobre">SOBRE</a></li>
+                <li><a href="index.html#contato">CONTATO</a></li>
+                <li><a href="#" id="abrir-login" class="menu-login">LOGIN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        <div class="cabecalho-secao">
+            <h2 class="titulo-categoria">TECNOLOGIA</h2>
+            <select id="filtro-categoria" class="selecao-categoria">
+                <option value="tecnologia.html" selected>TECNOLOGIA</option>
+                <option value="romance.html">ROMANCE</option>
+                <option value="ficcao.html">FICÇÃO</option>
+            </select>
+        </div>
+
+        <div class="grade-livros">
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/Entendendo-Algoritmos-Ilustrado-Programadores-Curiosos/dp/8575225634/ref=sr_1_4?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-4">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/71Vkg7GfPFL._SY425_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Entendendo os Algoritmos</h3>
+                    <p> Aditya Y. Bhargava </p>
+                    <a href="https://www.amazon.com.br/Entendendo-Algoritmos-Ilustrado-Programadores-Curiosos/dp/8575225634/ref=sr_1_4?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-4">
+                        <button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/c%C3%A9rebro-mundo-digital-desafios-leitura/dp/8552001446/ref=sr_1_2_sspa?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/41k2kxMZc3L._SY445_SX342_ML2_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>O cérebro no mundo digital</h3>
+                    <p> Maryanne Wolf</p>
+                    <a href="https://www.amazon.com.br/c%C3%A9rebro-mundo-digital-desafios-leitura/dp/8552001446/ref=sr_1_2_sspa?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1">
+                        <button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/T%C3%A9cnicas-Invas%C3%A3o-Aprenda-t%C3%A9cnicas-invas%C3%B5es/dp/6550440181/ref=sr_1_43?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-43">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/51QepTFdK7L._SY522_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Técnicas de Invasão</h3>
+                    <p> Bruno Fraga</p> <br>
+                    <a href="https://www.amazon.com.br/T%C3%A9cnicas-Invas%C3%A3o-Aprenda-t%C3%A9cnicas-invas%C3%B5es/dp/6550440181/ref=sr_1_43?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-43">
+                        <button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/Futuro-Presente-mundo-movido-tecnologia/dp/8504021319/ref=sr_1_56?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&xpid=DYcOUt7TPIPbX">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/814VOtqNg4L._SY425_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Futuro Presente</h3>
+                    <p> Guy Perelmuter </p> <br>
+                    <a href="https://www.amazon.com.br/Futuro-Presente-mundo-movido-tecnologia/dp/8504021319/ref=sr_1_56?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&xpid=DYcOUt7TPIPbX">
+                        <button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contato">
+        <div class="rodape-conteudo">
+            <div class="contato-info">
+                <h2 style="color: #8b0000; margin-bottom: 15px;">CONTATO</h2>
+                <p>Email: guilherme.or@estuante.iftm.edu.br</p>
+                <p>Tel: (34) 9665-8769</p>
+                <p style="margin-top: 10px;">Nossa Sede: IFTM Campus Uberaba, MG</p>
+            </div>
+            <div class="contato-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3756.2415516089855!2d-47.94056262391038!3d-19.69171703080644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94badd0768b556f3%3A0x6e9f1a0e8838b550!2sIFTM%20-%20Campus%20Uberaba!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.8rem; color: #444;">© 2026 BookHub - Todos os direitos reservados.</p>
+    </footer>
+
+    <div id="modal-login" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <h2 class="titulo-login">Entrar no BookHub</h2>
+            <form class="formulario-login">
+                <div class="grupo-campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="grupo-campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Sua senha" required>
+                </div>
+                <button type="submit" class="botao-acao btn-entrar">ENTRAR</button>
+                <div class="links-uteis">
+                    <a href="#">Esqueceu a senha?</a>
+                    <a href="#">Criar uma conta</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('modal-login');
+        const btnAbrir = document.getElementById('abrir-login');
+        const btnFechar = document.querySelector('.fechar-modal');
+
+        btnAbrir.addEventListener('click', function (e) {
+            e.preventDefault();
+            modal.style.display = 'flex';
+        });
+
+        btnFechar.addEventListener('click', function () {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', function (e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        document.getElementById('filtro-categoria').addEventListener('change', function () {
+            window.location.href = this.value;
+        });
+    </script>
+</body>
+
+</html>

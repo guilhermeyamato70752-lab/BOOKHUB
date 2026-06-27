@@ -1,0 +1,421 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    line-height: 1.6;
+}
+
+
+.barra-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: #000;
+    flex-wrap: wrap; /* Permite quebrar linha no celular */
+    gap: 15px;
+}
+
+.logotipo {
+    font-size: 24px;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.container-busca input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #444;
+    background: #222;
+    color: #fff;
+    width: 250px;
+    transition: all 0.3s ease;
+}
+
+/* Aplicação de Sombra no Input ao focar */
+.container-busca input:focus {
+    outline: none;
+    border-color: #8b0000;
+    box-shadow: 0 0 10px rgba(139, 0, 0, 0.5);
+}
+
+.menu-navegacao {
+    background: #8b0000;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.menu-navegacao ul {
+    display: flex;
+    list-style: none;
+    width: 100%;
+}
+
+.menu-navegacao ul li {
+    flex: 1;
+    text-align: center;
+}
+
+.menu-navegacao ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.menu-navegacao ul li a:hover {
+    background: #a30000;
+}
+
+
+.hero-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200') no-repeat center center/cover;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+
+.hero-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.55); /* Opacidade no fundo para destacar o texto */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7); /* Sombra marcante projetada */
+}
+
+.hero-conteudo h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Sombra no texto */
+}
+
+.hero-conteudo h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    /* Aplicação de Opacidade no texto secundário */
+    opacity: 0.85; 
+}
+
+.botao-destaque {
+    display: inline-block;
+    background: #8b0000;
+    color: #fff;
+    padding: 12px 30px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4); /* Sombra no botão */
+    transition: transform 0.2s, background 0.3s;
+}
+
+.botao-destaque:hover {
+    background: #a30000;
+    transform: translateY(-2px);
+}
+
+
+
+.conteudo-principal {
+    padding: 40px 5%;
+}
+
+.titulo-principal {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.cabecalho-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.selecao-categoria {
+    padding: 8px 15px;
+    background: #222;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 4px;
+}
+
+
+.grade-livros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+}
+
+
+.cartao-livro {
+    background: #1c1c1c;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Sombra sutil no card */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cartao-livro:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(139, 0, 0, 0.3); /* Sombra expande e ganha tom vermelho no hover */
+}
+
+.tag-categoria {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #8b0000;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+.capa-livro img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+
+.cartao-livro:hover .capa-livro img {
+    opacity: 0.75;
+}
+
+.detalhes-livro {
+    padding: 15px;
+    text-align: center;
+}
+
+.detalhes-livro h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.detalhes-livro p {
+    font-size: 0.9rem;
+    opacity: 0.7; /* Opacidade no nome do autor */
+    margin-bottom: 10px;
+}
+
+.botao-acao {
+    background: #8b0000;
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.botao-acao:hover {
+    background: #a30000;
+}
+
+
+.secao-info {
+    margin-top: 60px;
+    padding: 40px 0;
+    border-top: 1px solid #333;
+    text-align: center;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.info-item {
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.info-item h3 {
+    color: #8b0000;
+    margin-bottom: 10px;
+}
+
+.info-item p {
+    opacity: 0.8;
+}
+
+footer {
+    padding: 40px 5%;
+    background: #000;
+    text-align: center;
+    border-top: 2px solid #8b0000;
+}
+
+footer p {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    margin-top: 10px;
+}
+
+
+.fundo-modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75); /* Opacidade escura cobrindo o site de fundo */
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.conteudo-modal {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7); /* Sombra pesada projetada pelo modal */
+    animation: abrirModal 0.4s ease;
+}
+
+@keyframes abrirModal {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.fechar-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fechar-modal:hover {
+    color: #8b0000;
+}
+
+.titulo-login {
+    margin-bottom: 25px;
+    text-align: center;
+    color: #fff;
+    border-bottom: 2px solid #8b0000;
+    padding-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.grupo-campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.grupo-campo input {
+    width: 100%;
+    padding: 10px;
+    background: #2b2b2b;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: #fff;
+}
+
+.links-uteis {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.links-uteis a {
+    color: #aaa;
+    transition: color 0.2s;
+}
+
+.links-uteis a:hover {
+    color: #8b0000;
+}
+
+
+@media (max-width: 600px) {
+    .barra-topo {
+        flex-direction: column; /* Alinha logo e barra de busca verticalmente */
+        text-align: center;
+        padding: 20px;
+    }
+
+    .container-busca input {
+        width: 100%; /* Busca ocupa a largura inteira do celular */
+        max-width: 300px;
+    }
+
+    .menu-navegacao ul {
+        flex-direction: column; /* Menu vira uma lista vertical facilitando o toque */
+    }
+
+    .menu-navegacao ul li {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-banner {
+        padding: 50px 15px;
+    }
+
+    .hero-conteudo h2 {
+        font-size: 1.6rem; /* Reduz tamanho da fonte em telas pequenas */
+    }
+
+    .hero-conteudo h3 {
+        font-size: 1rem;
+    }
+
+    .cabecalho-secao {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .selecao-categoria {
+        width: 100%; /* Select ocupa toda a largura no celular */
+    }
+}

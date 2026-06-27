@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookHub - Ficção</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="barra-topo">
+            <a href="index.html">
+                <h1 class="logotipo">BookHub</h1>
+            </a>
+        </div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#sobre">SOBRE</a></li>
+                <li><a href="index.html#contato">CONTATO</a></li>
+                <li><a href="#" id="abrir-login" class="menu-login">LOGIN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        <div class="cabecalho-secao">
+            <h2 class="titulo-categoria">FICÇÃO</h2>
+            <select id="filtro-categoria" class="selecao-categoria">
+                <option value="ficcao.html" selected>FICÇÃO</option>
+                <option value="romance.html">ROMANCE</option>
+                <option value="tecnologia.html">TECNOLOGIA</option>
+            </select>
+        </div>
+
+        <div class="grade-livros">
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/Uma-Dobra-Tempo-Madeleine-LEngle/dp/8595081751/ref=sr_1_3?sr=8-3">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/814fe-s2DSL._SY466_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Uma dobra no tempo</h3>
+                    <p> Erico Assis</p>
+                    <a href="https://www.amazon.com.br/Uma-Dobra-Tempo-Madeleine-LEngle/dp/8595081751/ref=sr_1_3?sr=8-3"><button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/Devoradores-estrelas-Andy-Weir/dp/855651121X/ref=sr_1_29?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-29">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/51F50ycTBPS._SY445_SX342_ML2_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Devoradores de estrelas</h3>
+                    <p> Andy Weir</p>
+                    <a href="https://www.amazon.com.br/Devoradores-estrelas-Andy-Weir/dp/855651121X/ref=sr_1_29?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-29"><button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/Terra-%C3%A0-Lua-J%C3%BAlio-Verne/dp/6555521732/ref=sr_1_24?sr=8-24">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/713ouAX8DpL._SY466_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Da Terra à Lua </h3>
+                    <p> Júlio Verne </p>
+                    <a href="https://www.amazon.com.br/Terra-%C3%A0-Lua-J%C3%BAlio-Verne/dp/6555521732/ref=sr_1_24?sr=8-24"><button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+
+            <div class="cartao-livro">
+                <a href="https://www.amazon.com.br/Eu-Robo-Isaac-Asimov/dp/8576572001/ref=sr_1_32?sr=8-32">
+                    <div class="capa-livro"><img src="https://m.media-amazon.com/images/I/61ooZHl+CTL._SY466_.jpg"></div>
+                </a>
+                <div class="detalhes-livro">
+                    <h3>Eu, Robô </h3>
+                    <p> Isaac Asimov</p>
+                    <a href="https://www.amazon.com.br/Eu-Robo-Isaac-Asimov/dp/8576572001/ref=sr_1_32?sr=8-32"><button class="botao-acao">ONDE COMPRAR</button></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contato">
+        <div class="rodape-conteudo">
+            <div class="contato-info">
+                <h2 style="color: #8b0000; margin-bottom: 15px;">CONTATO</h2>
+                <p>Email: guilherme.or@estuante.iftm.edu.br</p>
+                <p>Tel: (34) 9665-8769</p>
+                <p style="margin-top: 10px;">Nossa Sede: IFTM Campus Uberaba, MG</p>
+            </div>
+            <div class="contato-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3756.2415516089855!2d-47.94056262391038!3d-19.69171703080644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94badd0768b556f3%3A0x6e9f1a0e8838b550!2sIFTM%20-%20Campus%20Uberaba!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.8rem; color: #444;">© 2026 BookHub - Todos os direitos reservados.</p>
+    </footer>
+
+    <div id="modal-login" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <h2 class="titulo-login">Entrar no BookHub</h2>
+            <form class="formulario-login">
+                <div class="grupo-campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="grupo-campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Sua senha" required>
+                </div>
+                <button type="submit" class="botao-acao btn-entrar">ENTRAR</button>
+                <div class="links-uteis">
+                    <a href="#">Esqueceu a senha?</a>
+                    <a href="#">Criar uma conta</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('modal-login');
+        const btnAbrir = document.getElementById('abrir-login');
+        const btnFechar = document.querySelector('.fechar-modal');
+
+        btnAbrir.addEventListener('click', function (e) {
+            e.preventDefault();
+            modal.style.display = 'flex';
+        });
+
+        btnFechar.addEventListener('click', function () {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', function (e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        document.getElementById('filtro-categoria').addEventListener('change', function () {
+            window.location.href = this.value;
+        });
+    </script>
+</body>
+
+</html>
